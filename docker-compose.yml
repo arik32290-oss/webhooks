@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:latest
+    container_name: webhooks-nginx
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
